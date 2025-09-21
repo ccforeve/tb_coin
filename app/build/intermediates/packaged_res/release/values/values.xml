@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="accessibility_service_description">淘宝自动点击器：帮助用户自动点击淘宝应用中的淘金币相关按钮，提升使用体验。此服务需要无障碍权限才能正常工作。</string>
+    <string name="app_name">淘宝自动点击器</string>
+    <string name="enable_service">开启无障碍服务</string>
+    <string name="instruction_text">1. 请先开启无障碍服务\n2. 打开淘宝App\n3. 进入需要自动点击的界面\n4. 应用会自动识别并点击橙色按钮</string>
+    <string name="service_disabled">未启用</string>
+    <string name="service_enabled">已启用</string>
+    <string name="service_status">服务状态</string>
+    <style name="Theme.TBAutoClicker" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>

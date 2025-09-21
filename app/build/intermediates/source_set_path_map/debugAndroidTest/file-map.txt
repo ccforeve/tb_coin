@@ -1,0 +1,6 @@
+com.tbautoclicker.test.app-core-1.5.0-0 C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\55a7c952a59b4ad396420699a1dbb950\transformed\core-1.5.0\res
+com.tbautoclicker.test.app-annotation-experimental-1.3.0-1 C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\84aa899e3899983f6f259b25f6ebf5fd\transformed\annotation-experimental-1.3.0\res
+com.tbautoclicker.test.app-androidTest-2 D:\Code\tb_coin\app\build\generated\res\resValues\androidTest\debug
+com.tbautoclicker.test.app-mergeDebugAndroidTestResources-3 D:\Code\tb_coin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.tbautoclicker.test.app-mergeDebugAndroidTestResources-4 D:\Code\tb_coin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.tbautoclicker.test.app-merged_res-5 D:\Code\tb_coin\app\build\intermediates\merged_res\debugAndroidTest

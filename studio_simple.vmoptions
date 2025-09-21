@@ -1,0 +1,8 @@
+# Android Studio VM options
+# 使用UTF-8编码保存此文件
+
+-Xms1024m
+-Xmx4096m
+-XX:ReservedCodeCacheSize=512m
+-XX:+UseG1GC
+-Dfile.encoding=UTF-8

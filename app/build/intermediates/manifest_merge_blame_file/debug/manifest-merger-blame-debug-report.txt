@@ -1,0 +1,184 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tbautoclicker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:4:5-78
+11-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:4:22-75
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:5:5-77
+12-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+13-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:6:5-82
+13-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:6:22-79
+14    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+14-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:7:5-83
+14-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:7:22-80
+15    <!-- 查询应用安装状态的权限，Android 11及以上版本需要 -->
+16    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+16-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:9:5-77
+16-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:9:22-74
+17    <!-- 更精确的权限声明方式（针对Android 13+） -->
+18    <queries>
+18-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:11:5-13:15
+19        <package android:name="com.taobao.taobao" />
+19-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:12:9-53
+19-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:12:18-50
+20    </queries>
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.tbautoclicker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.tbautoclicker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:15:5-51:19
+29        android:allowBackup="true"
+29-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:16:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.9.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ca4243f155346686dc8566a795e98ae2\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="true"
+33        android:icon="@mipmap/ic_launcher"
+33-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:17:9-43
+34        android:label="@string/app_name"
+34-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:18:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:19:9-54
+36        android:supportsRtl="true"
+36-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:20:9-35
+37        android:testOnly="true"
+38        android:theme="@style/Theme.TBAutoClicker" >
+38-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:21:9-51
+39        <activity
+39-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:23:9-30:20
+40            android:name="com.tbautoclicker.MainActivity"
+40-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:24:13-41
+41            android:exported="true" >
+41-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:25:13-36
+42            <intent-filter>
+42-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:26:13-29:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:27:17-69
+43-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:27:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:28:17-77
+45-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:28:27-74
+46            </intent-filter>
+47        </activity>
+48
+49        <service
+49-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:32:9-42:19
+50            android:name="com.tbautoclicker.AutoClickService"
+50-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:33:13-45
+51            android:exported="true"
+51-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:35:13-36
+52            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+52-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:34:13-79
+53            <intent-filter>
+53-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:36:13-38:29
+54                <action android:name="android.accessibilityservice.AccessibilityService" />
+54-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:37:17-92
+54-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:37:25-89
+55            </intent-filter>
+56
+57            <meta-data
+57-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:39:13-41:72
+58                android:name="android.accessibilityservice"
+58-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:40:17-60
+59                android:resource="@xml/accessibility_service_config" />
+59-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:41:17-69
+60        </service>
+61
+62        <!-- 悬浮窗服务 -->
+63        <service
+63-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:45:9-49:19
+64            android:name="com.tbautoclicker.FloatingWindowService"
+64-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:46:13-67
+65            android:exported="false"
+65-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:47:13-37
+66            android:foregroundServiceType="dataSync|systemExempted" >
+66-->D:\Code\tb_coin\app\src\main\AndroidManifest.xml:48:13-68
+67        </service>
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.tbautoclicker.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\fcfc23ca8ada8d27b4d30d35e98c48c5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\404793b04813353a23ec2ed9aeda7401\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\404793b04813353a23ec2ed9aeda7401\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\404793b04813353a23ec2ed9aeda7401\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+81                android:value="androidx.startup" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+82        </provider>
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\钟金春\.gradle\caches\9.0-milestone-1\transforms\ef4322322a0702db0cd1400e511bb09f\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>

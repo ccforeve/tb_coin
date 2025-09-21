@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+id close_button
+id controls_layout
+id enableButton
+id instructionText
+id openTaobaoButton
+id showFloatingWindowButton
+id start_button
+id statusText
+id stop_button
+id titleText
+id toggle_button
+layout activity_main
+layout floating_window_layout
+mipmap ic_launcher
+mipmap ic_launcher_round
+string accessibility_service_description
+string app_name
+string enable_service
+string instruction_text
+string service_disabled
+string service_enabled
+string service_status
+style Theme.TBAutoClicker
+xml accessibility_service_config
